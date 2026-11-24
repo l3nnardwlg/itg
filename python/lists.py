@@ -56,6 +56,14 @@ for i in range(0,n):
 print(a)
 
 # 6. größte Zahl des Zufallszahlenfeldes
+n = int(input("Maximalwert: "))
+a = list(range(0,n))
+for i in range(0,n):
+    a[i] = randint(0,n-1)
+print(a)
+print("Größte Zahl:", max(a))
+
+
 
 # 7. Summe aller Zahlen im Feld
 
