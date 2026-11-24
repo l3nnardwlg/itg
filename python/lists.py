@@ -3,9 +3,6 @@ from random import *
 n = int(input("Länge des Arrays: "))
 a = list(range(0,n))
 print(a)
-for i in range(0,n):
-    a[i] = 0
-print(a)
 
 # Malfolge der 3
 for i in range(0,n):
