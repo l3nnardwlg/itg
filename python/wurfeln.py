@@ -31,5 +31,13 @@ for i in range (0,100):
     z = randint(1,6)
     w[z] = w[z]+1
 
-    
+
+for i in range(1,7):
+    print(i, w[i])
 print(w)
+print("Einsen", w[1])
+print("Zweien", w[2])
+print("Dreien", w[3])
+print("Vieren", w[4])
+print("Fünfen", w[5])
+print("Sechsen", w[6])
