@@ -21,3 +21,15 @@ print("Fünfen", a.count(5))
 print("Sechsen", a.count(6))
 #print(a)
 
+print("andere methode")
+
+#andere methode
+w = [0]*7
+print(w)
+
+for i in range (0,100):
+    z = randint(1,6)
+    w[z] = w[z]+1
+
+    
+print(w)
